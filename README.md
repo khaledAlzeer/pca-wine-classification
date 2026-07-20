@@ -50,8 +50,8 @@ The `Wine.csv` dataset contains 13 chemical analysis measurements (e.g., Alcohol
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/pca-wine-classification/<repo-name>.git
-   cd <repo-name>
+   git clone https://github.com/khaledAlzeer/pca-wine-classification.git
+   cd pca-wine-classification
    ```
 2. Install dependencies:
    ```bash
